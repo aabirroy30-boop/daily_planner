@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<head lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>New Task</title>
+
+  <!-- Inter Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="new-task.css">
+</head>
+<body>
+
+<div class="app">
+  <div class="top-bar">
+    <span class="cancel"><a href="task.html">Cancel</a></span>
+    <h2>New Task</h2>
+    <button><button class="save"><a href="added_task.html">Save</a></button></span></span>
+  </div>
+
+  <div class="form">
+
+    <label>Task Title</label>
+    <input type="text" placeholder="e.g. Weekly Team Sync">
+
+    <label>Description</label>
+    <textarea placeholder="Add additional details..."></textarea>
+
+    <label>Due Date & Time</label>
+    <div class="calendar-box">
+      <div class="calendar-header">
+        <span>‹</span>
+        <h4>October 2023</h4>
+        <span>›</span>
+      </div>
+
+      <div class="weekdays">
+        <span>S</span><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span>
+      </div>
+
+      <div class="days">
+        <span></span><span></span><span></span><span>1</span><span>2</span><span>3</span><span>4</span>
+        <span class="selected">5</span><span>6</span><span>7</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+    <script src="new_task.js"></script>
+     </body>
+    </head>
+</html>
